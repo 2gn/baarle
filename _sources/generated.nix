@@ -27,13 +27,13 @@
   };
   codemark = {
     pname = "codemark";
-    version = "0.7.30";
+    version = "0.8.0";
     src = fetchFromGitHub {
       owner = "DanielCardonaRojas";
       repo = "codemark";
-      rev = "0.7.30";
+      rev = "0.8.0";
       fetchSubmodules = false;
-      sha256 = "sha256-W86rJXoWDtdhIkH4lSX9y+70L1sKJ1pvqDAg6j3XV08=";
+      sha256 = "sha256-rOmIvsBlpeZ7huW5W/7HThUw/TgoiKrWdGBf7+DzUEU=";
     };
   };
   countryfetch = {
@@ -49,46 +49,57 @@
   };
   drydock = {
     pname = "drydock";
-    version = "v1.1.4";
+    version = "v1.3.1";
     src = fetchFromGitHub {
       owner = "yetidevworks";
       repo = "drydock";
-      rev = "v1.1.4";
+      rev = "v1.3.1";
       fetchSubmodules = false;
-      sha256 = "sha256-23b8UEw8Lo9dj3JFKV36eXUhbzjfRRbXoe9xminIzVg=";
+      sha256 = "sha256-R3qCfp0pLQAWHgLgFi7tBhuPkS5acgrW9oc/Zw5Dr3I=";
     };
   };
   dskditto = {
     pname = "dskditto";
-    version = "v0.7.0";
+    version = "v0.7.1";
     src = fetchFromGitHub {
       owner = "jdefrancesco";
       repo = "dskDitto";
-      rev = "v0.7.0";
+      rev = "v0.7.1";
       fetchSubmodules = false;
-      sha256 = "sha256-2SNE+hFwGUBo3MUP7i4Wqydq2uIEJih9uZEZsZ7yw6w=";
+      sha256 = "sha256-eF/ARnP9EtWmvS+f0c6s6hDUecuDmF7uMknkptz8UBg=";
+    };
+  };
+  emeraldian = {
+    pname = "emeraldian";
+    version = "v0.10.2";
+    src = fetchFromGitHub {
+      owner = "iamrohithrnair";
+      repo = "emeraldian";
+      rev = "v0.10.2";
+      fetchSubmodules = false;
+      sha256 = "sha256-37cm5wVtBCxPj+SGZ3lKeUTJfOdj+lM2L12QoU+aM6Y=";
     };
   };
   flow = {
     pname = "flow";
-    version = "v0.2.5";
+    version = "v0.3.5";
     src = fetchFromGitHub {
       owner = "programmersd21";
       repo = "flow";
-      rev = "v0.2.5";
+      rev = "v0.3.5";
       fetchSubmodules = false;
-      sha256 = "sha256-V3OPABvWcul5wZEbyyfFnYZxDCfVy4ugye1yntpH1hU=";
+      sha256 = "sha256-rchyYPVqm/KCnvsYqUefvJRgscybYyNecgSG5DCNmWE=";
     };
   };
   flyline = {
     pname = "flyline";
-    version = "v1.8.0";
+    version = "v1.10.0";
     src = fetchFromGitHub {
       owner = "HalFrgrd";
       repo = "flyline";
-      rev = "v1.8.0";
+      rev = "v1.10.0";
       fetchSubmodules = false;
-      sha256 = "sha256-gmkp9gxI5xcU0n2rCc1TBh7C+cWi0GwIUyP7C+xKuA4=";
+      sha256 = "sha256-nOCawyqUdOkxaqFS11Tp9IaOm7hevWhnLjpxsr5YWCo=";
     };
   };
   gotz = {
@@ -115,57 +126,68 @@
   };
   herald = {
     pname = "herald";
-    version = "v0.7.5-beta.1";
+    version = "v0.10.0-beta.1";
     src = fetchFromGitHub {
       owner = "herald-email";
       repo = "herald-mail-app";
-      rev = "v0.7.5-beta.1";
+      rev = "v0.10.0-beta.1";
       fetchSubmodules = false;
-      sha256 = "sha256-O24TgRxiIxTXXyCs7H2VU6C5ZYNowZMBK0KYlPs6IWc=";
+      sha256 = "sha256-9rYKB5S0JDP1tWiACrtmaB2Nff9q7osX6BprKRvoowo=";
     };
   };
   keyward = {
     pname = "keyward";
-    version = "v1.0.3";
+    version = "v1.1.0";
     src = fetchFromGitHub {
       owner = "gateway-of-last-resort";
       repo = "keyward";
-      rev = "v1.0.3";
+      rev = "v1.1.0";
       fetchSubmodules = false;
-      sha256 = "sha256-VEpZnjwAQCSm2UnviaG4CBjLq7WqSIYX8jauTrLlaMk=";
+      sha256 = "sha256-PWWQ7nRXY+X8buI7IMwzdSgesYbjeiFvakhRzpTuBoI=";
     };
   };
   lazycut = {
     pname = "lazycut";
-    version = "v0.3.9";
+    version = "v0.4.0";
     src = fetchFromGitHub {
       owner = "emin-ozata";
       repo = "lazycut";
-      rev = "v0.3.9";
+      rev = "v0.4.0";
       fetchSubmodules = false;
-      sha256 = "sha256-SWcxk8GiXX81UZwv//1lukvXLtgMiJ7u4Rx1z6CKQoY=";
+      sha256 = "sha256-NBHUoYEs2PYXTNB0I4NWv57wYA6qUWo9Y8oz3gdfZLY=";
     };
   };
   lazyrsync = {
     pname = "lazyrsync";
-    version = "v0.3.0";
+    version = "v0.4.0";
     src = fetchFromGitHub {
       owner = "westpoint-io";
       repo = "lazyrsync";
-      rev = "v0.3.0";
+      rev = "v0.4.0";
       fetchSubmodules = false;
-      sha256 = "sha256-cM6FBNXSDOcPkAxf8gNtjaHl1mR7tH383zFIQlPj+GE=";
+      sha256 = "sha256-v4/UvglfXHmTmotK3wb0czKHyTJbWiDb6uxMuBmkwIo=";
+    };
+  };
+  line-cli = {
+    pname = "line-cli";
+    version = "v0.6.0";
+    src = fetchFromGitHub {
+      owner = "kongesque";
+      repo = "line-cli";
+      rev = "v0.6.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-zxcopLfu+YRncPAa7r/94TtWvZmyCOdfTwEdOF7azDw=";
     };
   };
   linecast = {
     pname = "linecast";
-    version = "v2.4.0";
+    version = "v2.12.0";
     src = fetchFromGitHub {
       owner = "ashuttl";
       repo = "linecast";
-      rev = "v2.4.0";
+      rev = "v2.12.0";
       fetchSubmodules = false;
-      sha256 = "sha256-xVpycdBpcoZ0nYyAibSTpMl2hCTrLWFJd7zNiMbpqYg=";
+      sha256 = "sha256-f/oD8QJtFV8jUEnu+JMziZaOWmBoWJ7ux4p7PI2lS2E=";
     };
   };
   omm = {
@@ -181,13 +203,13 @@
   };
   podliner = {
     pname = "podliner";
-    version = "v2.0.0";
+    version = "v2.3.0";
     src = fetchFromGitHub {
       owner = "timkicker";
       repo = "podliner";
-      rev = "v2.0.0";
+      rev = "v2.3.0";
       fetchSubmodules = false;
-      sha256 = "sha256-s7eNuI3iKYyMJi09fLzg9f3y4w4bUlcusZul5GnBeM4=";
+      sha256 = "sha256-8ZSv0svULWBQMjS+LdeiXkwTQpbWhkKF8Hh8xS0xUBc=";
     };
   };
   pwdsafety = {
@@ -203,27 +225,27 @@
   };
   redthread = {
     pname = "redthread";
-    version = "d8f46dd5486911bfaae1904737b32e8db8efbf33";
+    version = "6b10bd265b57f604317e8a9fac8abfd3c54feb3b";
     src = fetchgit {
       url = "https://github.com/B33pBeeps/redthread";
-      rev = "d8f46dd5486911bfaae1904737b32e8db8efbf33";
+      rev = "6b10bd265b57f604317e8a9fac8abfd3c54feb3b";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-nGE20xjMS4cGVIkHHULnMJKgZ5vVZtdpZGQxMPX3g3Q=";
+      sha256 = "sha256-Wj/98OYODc8zXd/lZdj1qt1aw1Q5uHNNVN2rHDrw91s=";
     };
-    date = "2026-06-17";
+    date = "2026-10-15";
   };
   rura = {
     pname = "rura";
-    version = "v1.13.0";
+    version = "v1.14.0";
     src = fetchFromGitHub {
       owner = "tlipinski";
       repo = "rura";
-      rev = "v1.13.0";
+      rev = "v1.14.0";
       fetchSubmodules = false;
-      sha256 = "sha256-4uq2lD0fMGpWTFlhtIU4Q73Hg/gyg0ClIa3UOJgSps4=";
+      sha256 = "sha256-TL4YY/5Z74PC9P4dU44xuC2KLAddk3e/Z9xX9iAdTo0=";
     };
   };
   sheets = {
@@ -239,35 +261,46 @@
   };
   sot = {
     pname = "sot";
-    version = "v6.1.0";
+    version = "v6.3.0";
     src = fetchFromGitHub {
       owner = "anistark";
       repo = "sot";
-      rev = "v6.1.0";
+      rev = "v6.3.0";
       fetchSubmodules = false;
-      sha256 = "sha256-qSUrU41Gef9Ufnh1CczBsrKDBAnEwdyFyN5jlG9O7lQ=";
+      sha256 = "sha256-2TVvYvOlshsXA44PPwgBPR6mDMIosYZ7JNbE0BiKphg=";
     };
   };
   superseedr = {
     pname = "superseedr";
-    version = "v1.0.14";
+    version = "v1.0.17";
     src = fetchFromGitHub {
       owner = "Jagalite";
       repo = "superseedr";
-      rev = "v1.0.14";
+      rev = "v1.0.17";
       fetchSubmodules = false;
-      sha256 = "sha256-RCPz4ugU7V5B6jl0wUg/mPxvoUX/TF0RM18tT0caTIM=";
+      sha256 = "sha256-NsEQmUFdI0Bl9kQX4Z2rF/tzkzMY/tI/5CPAIXDEJSg=";
+    };
+  };
+  ttl = {
+    pname = "ttl";
+    version = "v0.24.1";
+    src = fetchFromGitHub {
+      owner = "lance0";
+      repo = "ttl";
+      rev = "v0.24.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-8gvr0qQ14gjbOfBhgio1P0Xr6kW2rgDzik3Jv8iHAHs=";
     };
   };
   usbtree = {
     pname = "usbtree";
-    version = "v0.1.1";
+    version = "v0.1.2";
     src = fetchFromGitHub {
       owner = "gnomeria";
       repo = "usbtree";
-      rev = "v0.1.1";
+      rev = "v0.1.2";
       fetchSubmodules = false;
-      sha256 = "sha256-780SdrC2vaLQKJElabevYifBSv1WUOwjqYfbj7Fsm3E=";
+      sha256 = "sha256-jpOFKNauivxE+gs7geqgyoCYUS1/4MYkzs20BxeJAQQ=";
     };
   };
   watui = {
