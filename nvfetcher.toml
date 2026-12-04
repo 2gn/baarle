@@ -115,6 +115,22 @@ fetch.github = "kongesque/line-cli"
 src.github = "iamrohithrnair/emeraldian"
 fetch.github = "iamrohithrnair/emeraldian"
 
+[tinhorn]
+src.github = "puradox/tinhorn"
+fetch.github = "puradox/tinhorn"
+
+[ut]
+src.github = "ksdme/ut"
+fetch.github = "ksdme/ut"
+
+[rat-commander]
+src.github = "dividebysandwich/rat-commander"
+fetch.github = "dividebysandwich/rat-commander"
+
 [rustdesk-cli]
 src.github = "4nkitd/rustdesk-cli"
 fetch.github = "4nkitd/rustdesk-cli"
+
+[stax]
+src.github = "cesarferreira/stax"
+fetch.github = "cesarferreira/stax"

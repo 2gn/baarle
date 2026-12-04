@@ -413,6 +413,27 @@
         },
         "version": "v0.4.2"
     },
+    "rat-commander": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "rat-commander",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "dividebysandwich",
+            "repo": "rat-commander",
+            "rev": "v1.10.0",
+            "sha256": "sha256-Ypv9VkBqgh3Cg1bJKDUWddfgEuKVx/vGWAUsb0TLZlE=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v1.10.0"
+    },
     "redthread": {
         "cargoLock": null,
         "date": "2026-10-15",
@@ -517,6 +538,27 @@
         },
         "version": "v6.3.0"
     },
+    "stax": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "stax",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "cesarferreira",
+            "repo": "stax",
+            "rev": "v0.123.1",
+            "sha256": "sha256-zDE545tWU6dGW5WHGZtDnQDqP6iplPs5LsYDTp9iL0U=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.123.1"
+    },
     "superseedr": {
         "cargoLock": null,
         "date": null,
@@ -537,6 +579,27 @@
             "type": "github"
         },
         "version": "v1.0.17"
+    },
+    "tinhorn": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "tinhorn",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "puradox",
+            "repo": "tinhorn",
+            "rev": "v0.2.2",
+            "sha256": "sha256-nDTt5zWiGzBfaQUSCXevKYKC5UX9yEjBgs8MkqqMuW4=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.2.2"
     },
     "ttl": {
         "cargoLock": null,
@@ -579,6 +642,27 @@
             "type": "github"
         },
         "version": "v0.1.2"
+    },
+    "ut": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "ut",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "ksdme",
+            "repo": "ut",
+            "rev": "v0.7.0",
+            "sha256": "sha256-jWI1IUHxKfx9FeTyxdorKk0nTrhqASHODlp3CbET0zk=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.7.0"
     },
     "watui": {
         "cargoLock": null,

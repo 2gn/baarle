@@ -223,6 +223,17 @@
       sha256 = "sha256-/kLnlOJu+G+RDVhjH+zsXzF2PdFhqu8ZOz72wqbuixU=";
     };
   };
+  rat-commander = {
+    pname = "rat-commander";
+    version = "v1.10.0";
+    src = fetchFromGitHub {
+      owner = "dividebysandwich";
+      repo = "rat-commander";
+      rev = "v1.10.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-Ypv9VkBqgh3Cg1bJKDUWddfgEuKVx/vGWAUsb0TLZlE=";
+    };
+  };
   redthread = {
     pname = "redthread";
     version = "6b10bd265b57f604317e8a9fac8abfd3c54feb3b";
@@ -281,6 +292,17 @@
       sha256 = "sha256-2TVvYvOlshsXA44PPwgBPR6mDMIosYZ7JNbE0BiKphg=";
     };
   };
+  stax = {
+    pname = "stax";
+    version = "v0.123.1";
+    src = fetchFromGitHub {
+      owner = "cesarferreira";
+      repo = "stax";
+      rev = "v0.123.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-zDE545tWU6dGW5WHGZtDnQDqP6iplPs5LsYDTp9iL0U=";
+    };
+  };
   superseedr = {
     pname = "superseedr";
     version = "v1.0.17";
@@ -290,6 +312,17 @@
       rev = "v1.0.17";
       fetchSubmodules = false;
       sha256 = "sha256-NsEQmUFdI0Bl9kQX4Z2rF/tzkzMY/tI/5CPAIXDEJSg=";
+    };
+  };
+  tinhorn = {
+    pname = "tinhorn";
+    version = "v0.2.2";
+    src = fetchFromGitHub {
+      owner = "puradox";
+      repo = "tinhorn";
+      rev = "v0.2.2";
+      fetchSubmodules = false;
+      sha256 = "sha256-nDTt5zWiGzBfaQUSCXevKYKC5UX9yEjBgs8MkqqMuW4=";
     };
   };
   ttl = {
@@ -312,6 +345,17 @@
       rev = "v0.1.2";
       fetchSubmodules = false;
       sha256 = "sha256-jpOFKNauivxE+gs7geqgyoCYUS1/4MYkzs20BxeJAQQ=";
+    };
+  };
+  ut = {
+    pname = "ut";
+    version = "v0.7.0";
+    src = fetchFromGitHub {
+      owner = "ksdme";
+      repo = "ut";
+      rev = "v0.7.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-jWI1IUHxKfx9FeTyxdorKk0nTrhqASHODlp3CbET0zk=";
     };
   };
   watui = {
