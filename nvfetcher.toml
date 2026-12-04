@@ -114,3 +114,7 @@ fetch.github = "kongesque/line-cli"
 [emeraldian]
 src.github = "iamrohithrnair/emeraldian"
 fetch.github = "iamrohithrnair/emeraldian"
+
+[rustdesk-cli]
+src.github = "4nkitd/rustdesk-cli"
+fetch.github = "4nkitd/rustdesk-cli"

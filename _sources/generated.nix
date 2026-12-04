@@ -248,6 +248,17 @@
       sha256 = "sha256-TL4YY/5Z74PC9P4dU44xuC2KLAddk3e/Z9xX9iAdTo0=";
     };
   };
+  rustdesk-cli = {
+    pname = "rustdesk-cli";
+    version = "v0.2.0";
+    src = fetchFromGitHub {
+      owner = "4nkitd";
+      repo = "rustdesk-cli";
+      rev = "v0.2.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-OEAdS60SMLD6BrSMOk47Ayotf6kp2yQZfJjxR/KbdIk=";
+    };
+  };
   sheets = {
     pname = "sheets";
     version = "v0.3.0";
