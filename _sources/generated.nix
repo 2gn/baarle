@@ -270,6 +270,17 @@
       sha256 = "sha256-OEAdS60SMLD6BrSMOk47Ayotf6kp2yQZfJjxR/KbdIk=";
     };
   };
+  rustel = {
+    pname = "rustel";
+    version = "v0.1.13";
+    src = fetchFromGitHub {
+      owner = "tzfm";
+      repo = "rustel";
+      rev = "v0.1.13";
+      fetchSubmodules = false;
+      sha256 = "sha256-EXFfYKVnn4ywCm7xaqeoyxmip0L48oVlEtL+Dv7TYZI=";
+    };
+  };
   sheets = {
     pname = "sheets";
     version = "v0.3.0";

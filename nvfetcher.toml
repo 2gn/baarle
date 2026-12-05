@@ -134,3 +134,7 @@ fetch.github = "4nkitd/rustdesk-cli"
 [stax]
 src.github = "cesarferreira/stax"
 fetch.github = "cesarferreira/stax"
+
+[rustel]
+src.github = "tzfm/rustel"
+fetch.github = "tzfm/rustel"

@@ -50,6 +50,11 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Some packages need a newer Rust than the nixpkgs branch we pin.
+    rust-overlay = {
+      url = "github:oxalica/rust-overlay";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nix-update-soopy = {
       url = "github:soopyc/nix-update";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -68,6 +73,7 @@
       crane,
       treefmt-nix,
       nix-update-soopy,
+      rust-overlay,
       ...
     }@inputs:
     let
@@ -110,12 +116,22 @@
       # `pkgs`: when used as an overlay, `pkgs` is `final`, and resolving
       # `final.lib` would force the overlay's own result and recurse forever.
       packagesFromPkgsDir =
-        pkgs:
+        pkgs: rustBase:
         let
           craneLib = crane.mkLib pkgs;
+          # A few packages need a newer Rust than the pinned nixpkgs provides.
+          # `rustBase` deliberately does not include this overlay's own result;
+          # extending it with rust-overlay therefore cannot recurse.
+          rustPkgs = rustBase.extend (import rust-overlay);
         in
         lib.filesystem.packagesFromDirectoryRecursive {
-          callPackage = lib.callPackageWith (pkgs // { inherit craneLib; });
+          callPackage = lib.callPackageWith (
+            pkgs
+            // {
+              inherit craneLib;
+              rustToolchain = rustPkgs.rust-bin.stable."1.100.0".default;
+            }
+          );
           directory = ./packages;
         };
     in
@@ -123,13 +139,15 @@
       packages = forAllSystems (
         { pkgs, system, ... }:
         # `packages/` wins on name clashes with an input.
-        lib.mergeAttrs (packagesFromInputs system) (packagesFromPkgsDir pkgs)
+        lib.mergeAttrs (packagesFromInputs system) (packagesFromPkgsDir pkgs pkgs)
       );
       # The system is read from `prev`, not `final`: `final` already includes this
       # overlay, so touching it while building the overlay's result would recurse.
       overlays.default =
         final: prev:
-        lib.mergeAttrs (packagesFromInputs prev.stdenv.hostPlatform.system) (packagesFromPkgsDir final);
+        lib.mergeAttrs (packagesFromInputs prev.stdenv.hostPlatform.system) (
+          packagesFromPkgsDir final prev
+        );
 
       formatter = forAllSystems ({ system, ... }: treefmtEval.${system}.config.build.wrapper);
       checks = forAllSystems (

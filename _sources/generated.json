@@ -496,6 +496,27 @@
         },
         "version": "v0.2.0"
     },
+    "rustel": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "rustel",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "tzfm",
+            "repo": "rustel",
+            "rev": "v0.1.13",
+            "sha256": "sha256-EXFfYKVnn4ywCm7xaqeoyxmip0L48oVlEtL+Dv7TYZI=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.1.13"
+    },
     "sheets": {
         "cargoLock": null,
         "date": null,
