@@ -142,3 +142,23 @@ fetch.github = "tzfm/rustel"
 [kernwatch]
 src.github = "matthart1983/kernwatch"
 fetch.github = "matthart1983/kernwatch"
+
+[notion-cli-x86_64-linux]
+src.webpage = "https://ntn.dev/latest.txt"
+src.regex = "v([0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-zA-Z0-9.]+)?)"
+fetch.url = "https://ntn.dev/releases/v$ver/ntn-x86_64-unknown-linux-musl.tar.gz"
+
+[notion-cli-aarch64-linux]
+src.webpage = "https://ntn.dev/latest.txt"
+src.regex = "v([0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-zA-Z0-9.]+)?)"
+fetch.url = "https://ntn.dev/releases/v$ver/ntn-aarch64-unknown-linux-musl.tar.gz"
+
+[notion-cli-x86_64-darwin]
+src.webpage = "https://ntn.dev/latest.txt"
+src.regex = "v([0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-zA-Z0-9.]+)?)"
+fetch.url = "https://ntn.dev/releases/v$ver/ntn-x86_64-apple-darwin.tar.gz"
+
+[notion-cli-aarch64-darwin]
+src.webpage = "https://ntn.dev/latest.txt"
+src.regex = "v([0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-zA-Z0-9.]+)?)"
+fetch.url = "https://ntn.dev/releases/v$ver/ntn-aarch64-apple-darwin.tar.gz"

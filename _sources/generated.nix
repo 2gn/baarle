@@ -201,6 +201,38 @@
       sha256 = "sha256-f/oD8QJtFV8jUEnu+JMziZaOWmBoWJ7ux4p7PI2lS2E=";
     };
   };
+  notion-cli-aarch64-darwin = {
+    pname = "notion-cli-aarch64-darwin";
+    version = "0.23.36";
+    src = fetchurl {
+      url = "https://ntn.dev/releases/v0.23.36/ntn-aarch64-apple-darwin.tar.gz";
+      sha256 = "sha256-y3o2owUegW6aJrCv6JJEB8vN7M21n4fYizpzWz986/w=";
+    };
+  };
+  notion-cli-aarch64-linux = {
+    pname = "notion-cli-aarch64-linux";
+    version = "0.23.36";
+    src = fetchurl {
+      url = "https://ntn.dev/releases/v0.23.36/ntn-aarch64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-4UunT+WaHBTcqNvrDz8Iyca3E+rMCdeJFNSSD5xY8HI=";
+    };
+  };
+  notion-cli-x86_64-darwin = {
+    pname = "notion-cli-x86_64-darwin";
+    version = "0.23.36";
+    src = fetchurl {
+      url = "https://ntn.dev/releases/v0.23.36/ntn-x86_64-apple-darwin.tar.gz";
+      sha256 = "sha256-8WPE7u2Ryz6t6etboIi0zucTRMLI8+F4Q6pCNRABeW4=";
+    };
+  };
+  notion-cli-x86_64-linux = {
+    pname = "notion-cli-x86_64-linux";
+    version = "0.23.36";
+    src = fetchurl {
+      url = "https://ntn.dev/releases/v0.23.36/ntn-x86_64-unknown-linux-musl.tar.gz";
+      sha256 = "sha256-3zMJJoMxBTAczCnnVOKg3HmGxynnCpYuPbQnvQNNyCo=";
+    };
+  };
   omm = {
     pname = "omm";
     version = "v0.7.0";
