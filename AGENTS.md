@@ -245,8 +245,9 @@ craneLib.buildPackage {
 - If upstream needs a newer Rust than the pinned nixpkgs provides, see
   [Toolchains and the pinned nixpkgs](#toolchains-and-the-pinned-nixpkgs)
   instead of guessing at source patches.
-- Crane does not expose a `cargoBuildProfile` option here. Select a build
-  profile with `CARGO_PROFILE = "local";` (or the profile upstream documents).
+- The crane version this flake pins has no `cargoBuildProfile` option. Select a
+  build profile with `CARGO_PROFILE = "local";` (or the profile upstream
+  documents).
 - A workspace-root build compiles its `default-members`, which can include
   test-only binaries. To build only the intended package and keep those extras
   out of `result/bin/`:
@@ -352,6 +353,8 @@ git add nvfetcher.toml _sources/generated.nix _sources/generated.json packages/<
 git commit -m "add <name>"
 git push
 ```
+
+Add `flake.nix` and `flake.lock` too when the package changed them.
 
 Do not commit unrelated files or unrelated package bumps unless that is
 intended.
