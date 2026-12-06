@@ -54,6 +54,8 @@ Do not bump the nixpkgs input just to get a newer compiler for one package.
   can be run ad hoc with `nix run nixpkgs#nvfetcher`.
 - Network access while running `nvfetcher` and while fetching sources/build
   dependencies.
+- When inspecting GitHub repositories, prefer `gh api` (and other `gh` commands)
+  over unauthenticated `curl` so your GitHub credentials are used.
 
 ## 1. Inspect the upstream project first
 
