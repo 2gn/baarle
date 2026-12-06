@@ -138,3 +138,7 @@ fetch.github = "cesarferreira/stax"
 [rustel]
 src.github = "tzfm/rustel"
 fetch.github = "tzfm/rustel"
+
+[kernwatch]
+src.github = "matthart1983/kernwatch"
+fetch.github = "matthart1983/kernwatch"

@@ -135,6 +135,17 @@
       sha256 = "sha256-9rYKB5S0JDP1tWiACrtmaB2Nff9q7osX6BprKRvoowo=";
     };
   };
+  kernwatch = {
+    pname = "kernwatch";
+    version = "v0.5.1";
+    src = fetchFromGitHub {
+      owner = "matthart1983";
+      repo = "kernwatch";
+      rev = "v0.5.1";
+      fetchSubmodules = false;
+      sha256 = "sha256-qvZ3M+lf6Jn5Guqav6bc0aFl7P1RMyiLjSCBK1Yd1rI=";
+    };
+  };
   keyward = {
     pname = "keyward";
     version = "v1.1.0";
