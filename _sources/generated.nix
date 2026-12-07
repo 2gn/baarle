@@ -6,6 +6,17 @@
   dockerTools,
 }:
 {
+  abtop = {
+    pname = "abtop";
+    version = "v0.5.5";
+    src = fetchFromGitHub {
+      owner = "graykode";
+      repo = "abtop";
+      rev = "v0.5.5";
+      fetchSubmodules = false;
+      sha256 = "sha256-8dBAdaZ6SkSSktmk/KejnTJDikEQj1jBQ2LoiK54Pzk=";
+    };
+  };
   act3 = {
     pname = "act3";
     version = "v2.0.0";

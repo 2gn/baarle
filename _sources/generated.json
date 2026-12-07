@@ -1,4 +1,25 @@
 {
+    "abtop": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "abtop",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "graykode",
+            "repo": "abtop",
+            "rev": "v0.5.5",
+            "sha256": "sha256-8dBAdaZ6SkSSktmk/KejnTJDikEQj1jBQ2LoiK54Pzk=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "v0.5.5"
+    },
     "act3": {
         "cargoLock": null,
         "date": null,

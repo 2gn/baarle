@@ -162,3 +162,7 @@ fetch.url = "https://ntn.dev/releases/v$ver/ntn-x86_64-apple-darwin.tar.gz"
 src.webpage = "https://ntn.dev/latest.txt"
 src.regex = "v([0-9]+\\.[0-9]+\\.[0-9]+(?:-[a-zA-Z0-9.]+)?)"
 fetch.url = "https://ntn.dev/releases/v$ver/ntn-aarch64-apple-darwin.tar.gz"
+
+[abtop]
+src.github = "graykode/abtop"
+fetch.github = "graykode/abtop"
